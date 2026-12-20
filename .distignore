@@ -1,0 +1,11 @@
+.git
+.github
+.gitignore
+.distignore
+.DS_Store
+.patch-backups
+node_modules
+scripts
+tests
+*.zip
+*.command
