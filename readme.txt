@@ -2,7 +2,7 @@
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 0.0.1
+Stable tag: 0.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -10,14 +10,34 @@ Pro add-on for Autopotamus. Early development: no features are active yet.
 
 == Description ==
 
-Autopotamus Pro is in early development. This version only contains the add-on scaffold; it adds no features and makes no external calls.
+= External services =
+Webhooks Pro sends data to the web addresses you add under Settings, API and Webhooks, and to no one else. Nothing is sent until you add an address and the module is on. Each request holds the event name, time and the details of the event (for a new lead: the lead number, page, keyword and campaign tags, plus email and name when the person gave consent). The service that receives it is the one you chose; its own privacy terms apply.
+
+AI Writer Pro, when you press Add images, asks the image source you chose in the free plugin (Pixabay, or OpenAI for AI images) for one image per draft, with the same keywords and key as the single Add image button in the free plugin. Nothing is sent otherwise.
+
+Autopotamus Pro is in early development. It adds optional modules to the free plugin (Advert Rotation, Autopilot, AI Writer, Smart Placement, Webhooks), each off until you switch it on. The only external calls are the ones described above, and only when you turn them on.
 
 == Changelog ==
 
+= 0.0.2 =
+* AI Writer Pro module: Bulk and Schedule holds up to 500 keywords (50 requests a day, 20 filed per hourly check; each still needs your approval), and Approval Queue > Drafts gets a button that adds images to up to 10 AI drafts without one. Off until you turn it on in Settings, Modules. Image sources are the ones you set up; see External services.
+* Autopilot Pro, Hands-off level: a draft that Autopilot just wrote (Balanced on) is marked approved when its Content Score reaches your minimum (50 to 100, default 80). It stays a draft and is never published. Off by default.
+* Autopilot Pro module: holiday mode (hold Autopilot and, if you choose, the weekly email between two dates) and a review schedule (every week, every second week, or the first week of the month). Off until you turn it on in Settings, Modules. It only holds runs; it never starts, writes, approves or publishes anything.
+* Advert Rotation Pro module: per-advert date window, daily view cap and search-intent rule, and an option to never repeat an advert on one page. Switched off until you turn it on in Settings, Modules.
+* Webhooks Pro (module, off until you switch it on and add an address): send signed webhooks when a lead is added or a placement winner is used. Each request carries an HMAC-SHA256 signature, failed deliveries are retried up to four times, and a delivery log shows the result. Lead details (email, name) are sent only for leads that gave consent.
+* Smart Placement Pro (module, off until you switch it on): run any number of placement tests at once, optionally let Pro use a clear winner by itself once a day (off by default), and see a history of positions that won.
+* Foundation: Pro checks that the free plugin is active and new enough (0.0.5 or newer) before it runs, and says why in an admin notice if not.
+* Modules: Pro modules register with the free plugin's module list and stay off until you switch them on in Settings, Modules.
+* License: new Settings, Pro License screen shows the license state ("Not licensed"). No license service is connected in this pre-release, so nothing is locked and nothing is sent anywhere.
+
 = 0.0.1 =
 * Initial scaffold: add-on header and development environment.
+* Skins: the add-on now registers the skin packs in its own skins folder with the free plugin. No skins are included yet.
 
 == Upgrade Notice ==
+
+= 0.0.2 =
+Adds the Pro foundation. Needs Autopotamus 0.0.5 or newer.
 
 = 0.0.1 =
 Initial development version.
