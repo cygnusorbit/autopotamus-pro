@@ -46,6 +46,7 @@ final class Bootstrap {
 			return;
 		}
 		if ( is_admin() ) {
+			Admin\LicenseNotice::init();
 			Admin\LicensePage::init();
 		}
 		// Pro modules register on 'autopotamus_register_modules' (see Registry).

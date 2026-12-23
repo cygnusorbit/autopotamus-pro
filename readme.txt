@@ -2,7 +2,7 @@
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 0.0.3
+Stable tag: 0.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,10 @@ AI Writer Pro, when you press Add images, asks the image source you chose in the
 Autopotamus Pro is in early development. It adds optional modules to the free plugin (Advert Rotation, Autopilot, AI Writer, Smart Placement, Webhooks), each off until you switch it on. The only external calls are the ones described above, and only when you turn them on.
 
 == Changelog ==
+
+= 0.0.4 =
+* License: the Pro modules now need an active licence. With no key, or an expired one, they pause; your content, settings and saved data are not touched. A key that was active keeps working if the store cannot be reached for a while.
+* License: a warning notice on Autopotamus screens and the Plugins screen while no licence is active or it has expired, with a link to Settings, Pro License. Admins only, can be dismissed for 7 days, and sends nothing to the store.
 
 = 0.0.3 =
 * License note: while a licence is active, the Pro License screen no longer says nothing is sent to the store; it says the key is checked once a day and how to stop that.
@@ -41,6 +45,9 @@ Autopotamus Pro is in early development. It adds optional modules to the free pl
 * Skins: the add-on now registers the skin packs in its own skins folder with the free plugin. No skins are included yet.
 
 == Upgrade Notice ==
+
+= 0.0.4 =
+The Pro modules now need an active KeyLion licence. After updating, enter your key on Settings, Pro License. Your content and settings are not changed.
 
 = 0.0.3 =
 Pro can now be activated with a KeyLion licence key (Settings, Pro License) and updated from the store. Nothing is locked yet and nothing is sent until you press Activate.

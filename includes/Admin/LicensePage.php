@@ -63,6 +63,9 @@ final class LicensePage {
 		echo '<tr><th scope="row">' . esc_html__( 'Pro modules', 'autopotamus-pro' ) . '</th><td>' . esc_html( (string) count( Registry::ids() ) ) . '</td></tr>';
 		echo '</tbody></table>';
 		self::notice();
+		if ( License::ENFORCED && ! License::allows() ) {
+			echo '<p class="ap-muted">' . esc_html__( 'The Pro modules are paused until a licence is active. Your content, settings and saved data are not changed.', 'autopotamus-pro' ) . '</p>';
+		}
 		if ( $provider->ready() ) {
 			self::form( 'active' === $status );
 			$note = 'active' === $status
@@ -70,7 +73,7 @@ final class LicensePage {
 				: __( 'Nothing is sent to the store until you press Activate. After that your key and this site address are checked with the store once a day, and update checks go to the same store.', 'autopotamus-pro' );
 			echo '<p class="ap-muted">' . esc_html( $note ) . '</p>';
 		} else {
-			echo '<p class="ap-muted">' . esc_html__( 'The licence link is not set up yet, so nothing is locked and nothing is sent anywhere.', 'autopotamus-pro' ) . '</p>';
+			echo '<p class="ap-muted">' . esc_html__( 'The licence link is not set up yet, so nothing is sent anywhere.', 'autopotamus-pro' ) . '</p>';
 		}
 		echo '</div>';
 	}

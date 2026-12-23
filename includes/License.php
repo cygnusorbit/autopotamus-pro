@@ -1,8 +1,8 @@
 <?php
 /**
- * License state for Pro. Pre-release builds (0.0.x) show the state but do not lock features while
- * the KeyLion link is being tested. When ENFORCED is switched on and the provider reports "active" this class
- * becomes the one place that gates Pro features.
+ * License state for Pro. Pro modules run only while the license is active. A key that was active but cannot be
+ * re-checked right now (store unreachable) keeps working. No license or an expired one pauses the Pro modules;
+ * content, settings and saved data are never touched. This class is the one place that gates Pro features.
  *
  * @package AutopotamusPro
  */
@@ -16,8 +16,8 @@ defined( 'ABSPATH' ) || exit;
 
 final class License {
 
-	/** Pre-release: features are not locked until a license provider is connected. */
-	public const ENFORCED = false;
+	/** Pro modules need an active license. */
+	public const ENFORCED = true;
 
 	/**
 	 * The provider in use (KeyLion first).
@@ -35,9 +35,9 @@ final class License {
 	}
 
 	/**
-	 * Whether Pro features may run. True in pre-release builds; afterwards only for an active license.
+	 * Whether Pro features may run: an active license, or a saved key the store could not re-check right now (grace).
 	 */
 	public static function allows(): bool {
-		return ! self::ENFORCED || 'active' === self::status();
+		return ! self::ENFORCED || in_array( self::status(), array( 'active', 'unknown' ), true );
 	}
 }
