@@ -1,7 +1,7 @@
 <?php
 /**
- * License state for Pro. Pre-release builds (0.0.x) show the state but do not lock features,
- * because no license service is connected yet. When the provider reports "active" this class
+ * License state for Pro. Pre-release builds (0.0.x) show the state but do not lock features while
+ * the KeyLion link is being tested. When ENFORCED is switched on and the provider reports "active" this class
  * becomes the one place that gates Pro features.
  *
  * @package AutopotamusPro

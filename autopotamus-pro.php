@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Autopotamus Pro
  * Description:       Pro add-on for Autopotamus.
- * Version:           0.0.2
+ * Version:           0.0.3
  * Requires at least: 6.4
  * Requires PHP:      8.1
  * Author:            1Hotdesigns
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AUTOPOTAMUS_PRO_VERSION', '0.0.2' );
+define( 'AUTOPOTAMUS_PRO_VERSION', '0.0.3' );
 define( 'AUTOPOTAMUS_PRO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AUTOPOTAMUS_PRO_MIN_CORE', '0.0.5' );
 

@@ -8,6 +8,7 @@
 namespace AutopotamusPro\Admin;
 
 use AutopotamusPro\License;
+use AutopotamusPro\License\KeyLionProvider;
 use AutopotamusPro\Registry;
 use Autopotamus\Core\Admin\Ui;
 
@@ -61,9 +62,52 @@ final class LicensePage {
 		echo '<tr><th scope="row">' . esc_html__( 'Pro version', 'autopotamus-pro' ) . '</th><td>' . esc_html( AUTOPOTAMUS_PRO_VERSION ) . '</td></tr>';
 		echo '<tr><th scope="row">' . esc_html__( 'Pro modules', 'autopotamus-pro' ) . '</th><td>' . esc_html( (string) count( Registry::ids() ) ) . '</td></tr>';
 		echo '</tbody></table>';
-		if ( ! License::ENFORCED ) {
-			echo '<p class="ap-muted">' . esc_html__( 'This is a pre-release build. No license service is connected yet, so nothing is locked and nothing is sent anywhere.', 'autopotamus-pro' ) . '</p>';
+		self::notice();
+		if ( $provider->ready() ) {
+			self::form( 'active' === $status );
+			$note = 'active' === $status
+				? __( 'Your key and this site address are checked with the store once a day, and update checks go to the same store. Press Deactivate to stop that and free the activation.', 'autopotamus-pro' )
+				: __( 'Nothing is sent to the store until you press Activate. After that your key and this site address are checked with the store once a day, and update checks go to the same store.', 'autopotamus-pro' );
+			echo '<p class="ap-muted">' . esc_html( $note ) . '</p>';
+		} else {
+			echo '<p class="ap-muted">' . esc_html__( 'The licence link is not set up yet, so nothing is locked and nothing is sent anywhere.', 'autopotamus-pro' ) . '</p>';
 		}
 		echo '</div>';
+	}
+
+	/**
+	 * Result of the last activate or deactivate (display only: the SDK sets these after its own checks).
+	 */
+	private static function notice(): void {
+		if ( empty( $_GET['kl_msg'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- display only.
+			return;
+		}
+		$type = ! empty( $_GET['kl_ok'] ) ? 'success' : 'error'; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		$text = sanitize_text_field( rawurldecode( wp_unslash( $_GET['kl_msg'] ) ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+		echo '<div class="notice notice-' . esc_attr( $type ) . ' inline"><p>' . esc_html( $text ) . '</p></div>';
+	}
+
+	/**
+	 * The key form. It posts to the SDK, which checks the nonce and the capability.
+	 *
+	 * @param bool $active Whether the key is active now.
+	 */
+	private static function form( bool $active ): void {
+		$name   = KeyLionProvider::action_name( $active ? 'deactivate' : 'activate' );
+		$client = KeyLionProvider::client();
+		$state  = $client ? $client->status() : array();
+		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
+		echo '<input type="hidden" name="action" value="' . esc_attr( $name ) . '" />';
+		echo '<input type="hidden" name="kl_return" value="' . esc_url( \Autopotamus\Core\Admin\Menu::url( 'set_pro' ) ) . '" />';
+		wp_nonce_field( $name );
+		if ( $active ) {
+			echo '<p><code>' . esc_html( str_repeat( '•', 12 ) . substr( (string) ( $state['key'] ?? '' ), -4 ) ) . '</code></p>';
+			echo '<p><button type="submit" class="button">' . esc_html__( 'Deactivate on this site', 'autopotamus-pro' ) . '</button></p>';
+		} else {
+			echo '<p><label for="ap-pro-key"><strong>' . esc_html__( 'License key', 'autopotamus-pro' ) . '</strong></label><br />';
+			echo '<input type="text" id="ap-pro-key" name="license_key" class="regular-text code" autocomplete="off" required /></p>';
+			echo '<p><button type="submit" class="button button-primary">' . esc_html__( 'Activate', 'autopotamus-pro' ) . '</button></p>';
+		}
+		echo '</form>';
 	}
 }

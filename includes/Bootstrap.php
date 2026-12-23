@@ -32,6 +32,7 @@ final class Bootstrap {
 	 * Hook registration (runs on plugins_loaded, after the free plugin booted).
 	 */
 	public static function init(): void {
+		License\KeyLionProvider::boot();
 		$problem = self::problem();
 		if ( null !== $problem ) {
 			add_action(

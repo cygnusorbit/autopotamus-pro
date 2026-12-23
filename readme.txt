@@ -2,7 +2,7 @@
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 0.0.2
+Stable tag: 0.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,11 +13,18 @@ Pro add-on for Autopotamus. Early development: no features are active yet.
 = External services =
 Webhooks Pro sends data to the web addresses you add under Settings, API and Webhooks, and to no one else. Nothing is sent until you add an address and the module is on. Each request holds the event name, time and the details of the event (for a new lead: the lead number, page, keyword and campaign tags, plus email and name when the person gave consent). The service that receives it is the one you chose; its own privacy terms apply.
 
+Licence and updates (KeyLion): once you enter your Pro licence key on Settings, Pro License and press Activate, Autopotamus Pro sends the key, this site's address, the Pro version and the product number to the store you bought it from (1hotdesigns.com) to activate it, checks the same details once a day, and asks the same store whether a newer Pro version exists. Nothing is sent before you press Activate. No content, API keys or visitor data are sent. The store's own privacy terms apply.
+
 AI Writer Pro, when you press Add images, asks the image source you chose in the free plugin (Pixabay, or OpenAI for AI images) for one image per draft, with the same keywords and key as the single Add image button in the free plugin. Nothing is sent otherwise.
 
 Autopotamus Pro is in early development. It adds optional modules to the free plugin (Advert Rotation, Autopilot, AI Writer, Smart Placement, Webhooks), each off until you switch it on. The only external calls are the ones described above, and only when you turn them on.
 
 == Changelog ==
+
+= 0.0.3 =
+* License note: while a licence is active, the Pro License screen no longer says nothing is sent to the store; it says the key is checked once a day and how to stop that.
+* License: Pro can now be activated with a KeyLion licence key (Settings, Pro License) and receives updates from the store through the normal WordPress updater. The link stays off until the store product number is set. Pro features are still not locked in this pre-release.
+* License: new Settings, Pro License screen shows the license state.
 
 = 0.0.2 =
 * AI Writer Pro module: Bulk and Schedule holds up to 500 keywords (50 requests a day, 20 filed per hourly check; each still needs your approval), and Approval Queue > Drafts gets a button that adds images to up to 10 AI drafts without one. Off until you turn it on in Settings, Modules. Image sources are the ones you set up; see External services.
@@ -28,13 +35,15 @@ Autopotamus Pro is in early development. It adds optional modules to the free pl
 * Smart Placement Pro (module, off until you switch it on): run any number of placement tests at once, optionally let Pro use a clear winner by itself once a day (off by default), and see a history of positions that won.
 * Foundation: Pro checks that the free plugin is active and new enough (0.0.5 or newer) before it runs, and says why in an admin notice if not.
 * Modules: Pro modules register with the free plugin's module list and stay off until you switch them on in Settings, Modules.
-* License: new Settings, Pro License screen shows the license state ("Not licensed"). No license service is connected in this pre-release, so nothing is locked and nothing is sent anywhere.
 
 = 0.0.1 =
 * Initial scaffold: add-on header and development environment.
 * Skins: the add-on now registers the skin packs in its own skins folder with the free plugin. No skins are included yet.
 
 == Upgrade Notice ==
+
+= 0.0.3 =
+Pro can now be activated with a KeyLion licence key (Settings, Pro License) and updated from the store. Nothing is locked yet and nothing is sent until you press Activate.
 
 = 0.0.2 =
 Adds the Pro foundation. Needs Autopotamus 0.0.5 or newer.
