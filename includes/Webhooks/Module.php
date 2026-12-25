@@ -41,6 +41,10 @@ final class Module {
 				'id'   => self::ID,
 				'name' => 'Webhooks Pro',
 				'desc' => 'Send signed webhooks to addresses you add when a lead is added or a placement winner is used.',
+				'i18n' => static fn(): array => array(
+					'name' => __( 'Webhooks Pro', 'autopotamus-pro' ),
+					'desc' => __( 'Send signed webhooks to addresses you add when a lead is added or a placement winner is used.', 'autopotamus-pro' ),
+				),
 				'init' => array( self::class, 'init' ),
 			)
 		);

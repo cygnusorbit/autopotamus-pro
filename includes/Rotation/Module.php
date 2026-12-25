@@ -29,6 +29,10 @@ final class Module {
 				'id'   => self::ID,
 				'name' => 'Advert Rotation Pro',
 				'desc' => 'Rules per advert: dates, a daily view cap and search intent. Optional: never repeat an advert on one page.',
+				'i18n' => static fn(): array => array(
+					'name' => __( 'Advert Rotation Pro', 'autopotamus-pro' ),
+					'desc' => __( 'Rules per advert: dates, a daily view cap and search intent. Optional: never repeat an advert on one page.', 'autopotamus-pro' ),
+				),
 				'init' => array( self::class, 'init' ),
 			)
 		);

@@ -42,6 +42,10 @@ final class Registry {
 	 */
 	public static function register_all(): void {
 		foreach ( self::$modules as $def ) {
+			// Translated here (init), not in add() (plugins_loaded), which is too early.
+			if ( isset( $def['i18n'] ) && is_callable( $def['i18n'] ) ) {
+				$def = array_merge( $def, (array) call_user_func( $def['i18n'] ) );
+			}
 			\Autopotamus\Core\Modules::register( $def );
 		}
 	}

@@ -1,0 +1,444 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: th\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Your Autopotamus Pro licence has expired, so its modules are paused. Renew it, then enter the new key. Your content and settings are not changed."
+msgstr "สิทธิ์การใช้งาน Autopotamus Pro หมดอายุ โมดูลจึงหยุดชั่วคราว ต่ออายุแล้วใส่คีย์ใหม่ เนื้อหาและการตั้งค่าของคุณไม่เปลี่ยนแปลง"
+
+msgid "Autopotamus Pro is not licensed, so its modules are paused. Enter your licence key to switch them on and get updates."
+msgstr "Autopotamus Pro ยังไม่ได้เปิดใช้สิทธิ์ โมดูลจึงหยุดชั่วคราว ใส่คีย์สิทธิ์การใช้งานเพื่อเปิดโมดูลและรับอัปเดต"
+
+msgid "Enter licence key"
+msgstr "ใส่คีย์สิทธิ์การใช้งาน"
+
+msgid "Dismiss for 7 days"
+msgstr "ซ่อนไว้ 7 วัน"
+
+msgid "You are not allowed to do that."
+msgstr "คุณไม่ได้รับอนุญาตให้ทำรายการนี้"
+
+msgid "Pro License"
+msgstr "สิทธิ์การใช้งาน Pro"
+
+msgid "See whether your Pro licence is active and manage it."
+msgstr "ดูว่าสิทธิ์ Pro ของคุณใช้งานอยู่หรือไม่ และจัดการสิทธิ์"
+
+msgid "Not licensed"
+msgstr "ยังไม่ได้เปิดใช้สิทธิ์"
+
+msgid "Active"
+msgstr "ใช้งานอยู่"
+
+msgid "Expired"
+msgstr "หมดอายุ"
+
+msgid "Unknown"
+msgstr "ไม่ทราบ"
+
+msgid "License service"
+msgstr "บริการตรวจสอบสิทธิ์"
+
+msgid "Pro version"
+msgstr "เวอร์ชัน Pro"
+
+msgid "Pro modules"
+msgstr "โมดูล Pro"
+
+msgid "The Pro modules are paused until a licence is active. Your content, settings and saved data are not changed."
+msgstr "โมดูล Pro หยุดชั่วคราวจนกว่าจะเปิดใช้สิทธิ์ เนื้อหา การตั้งค่า และข้อมูลที่บันทึกไว้ไม่เปลี่ยนแปลง"
+
+msgid "Your key and this site address are checked with the store once a day, and update checks go to the same store. Press Deactivate to stop that and free the activation."
+msgstr "คีย์ของคุณและที่อยู่เว็บไซต์นี้จะถูกตรวจกับร้านค้าวันละครั้ง และการตรวจอัปเดตไปยังร้านค้าเดียวกัน กดปิดใช้งานเพื่อหยุดและคืนสิทธิ์การเปิดใช้"
+
+msgid "Nothing is sent to the store until you press Activate. After that your key and this site address are checked with the store once a day, and update checks go to the same store."
+msgstr "จะไม่มีการส่งข้อมูลไปยังร้านค้าจนกว่าคุณจะกดเปิดใช้งาน หลังจากนั้นคีย์และที่อยู่เว็บไซต์นี้จะถูกตรวจกับร้านค้าวันละครั้ง และการตรวจอัปเดตไปยังร้านค้าเดียวกัน"
+
+msgid "The licence link is not set up yet, so nothing is sent anywhere."
+msgstr "ยังไม่ได้ตั้งค่าการเชื่อมต่อสิทธิ์ จึงไม่มีการส่งข้อมูลใด ๆ"
+
+msgid "Deactivate on this site"
+msgstr "ปิดใช้งานบนเว็บไซต์นี้"
+
+msgid "License key"
+msgstr "คีย์สิทธิ์การใช้งาน"
+
+msgid "Activate"
+msgstr "เปิดใช้งาน"
+
+msgid "Skipped: holiday mode is on."
+msgstr "ข้าม: โหมดวันหยุดเปิดอยู่"
+
+msgid "Skipped: the review schedule sends only every second week or in the first week of the month."
+msgstr "ข้าม: กำหนดการสรุปจะส่งเฉพาะสัปดาห์เว้นสัปดาห์หรือสัปดาห์แรกของเดือน"
+
+msgid "Autopilot Pro"
+msgstr "ระบบอัตโนมัติ Pro"
+
+msgid "Holiday mode on"
+msgstr "โหมดวันหยุดเปิดอยู่"
+
+msgid "Working"
+msgstr "กำลังทำงาน"
+
+msgid "Holiday mode"
+msgstr "โหมดวันหยุด"
+
+msgid "Holds Autopilot between the two dates. Nothing is lost: it carries on by itself after the end date. Off by default."
+msgstr "พักระบบอัตโนมัติระหว่างสองวันที่กำหนด ไม่มีอะไรสูญหาย ระบบจะทำงานต่อเองหลังวันสิ้นสุด ปิดไว้เป็นค่าเริ่มต้น"
+
+msgid "From"
+msgstr "ตั้งแต่"
+
+msgid "Until (included)"
+msgstr "ถึง (รวมวันนั้น)"
+
+msgid "Hold Autopilot"
+msgstr "พักระบบอัตโนมัติ"
+
+msgid "The daily run is skipped while holiday mode is on. \"Run once now\" still works."
+msgstr "ข้ามการทำงานประจำวันขณะเปิดโหมดวันหยุด ปุ่ม “Run once now” ยังใช้ได้"
+
+msgid "Hold the Weekly Review email"
+msgstr "พักอีเมลสรุปประจำสัปดาห์"
+
+msgid "No email is sent while holiday mode is on."
+msgstr "ไม่ส่งอีเมลขณะเปิดโหมดวันหยุด"
+
+msgid "Hands-off: approve good drafts"
+msgstr "ปล่อยมือ: อนุมัติฉบับร่างที่ดี"
+
+msgid "Off by default. Needs \"Balanced\" on. A draft that Autopilot just wrote is marked approved when its Content Score reaches the minimum below. Approving does not publish. A draft is published only by you, or by Autopilot if you switched on publishing there. Review drafts anyway; unattended AI content can fall under Google's spam policy on scaled content."
+msgstr "ปิดเป็นค่าเริ่มต้น ต้องเปิด \"Balanced\" แบบร่างที่ Autopilot เพิ่งเขียนจะถูกทำเครื่องหมายอนุมัติเมื่อ Content Score ถึงขั้นต่ำด้านล่าง การอนุมัติไม่ได้เผยแพร่ แบบร่างจะเผยแพร่โดยคุณ หรือโดย Autopilot หากคุณเปิดการเผยแพร่ไว้ที่นั่น ควรตรวจแบบร่างอยู่ดี เนื้อหา AI ที่ไม่มีคนดูแลอาจเข้าข่ายนโยบายสแปมของ Google"
+
+msgid "Minimum Content Score to approve"
+msgstr "คะแนนเนื้อหาขั้นต่ำสำหรับการอนุมัติ"
+
+msgid "Weekly Review email schedule"
+msgstr "กำหนดการอีเมลสรุปประจำสัปดาห์"
+
+msgid "Every week"
+msgstr "ทุกสัปดาห์"
+
+msgid "Every second week"
+msgstr "สัปดาห์เว้นสัปดาห์"
+
+msgid "First week of the month"
+msgstr "สัปดาห์แรกของเดือน"
+
+msgid "The day and hour are set in the Weekly Review email card. This only decides which weeks send. Dates use the site time zone."
+msgstr "วันและเวลาตั้งในการ์ดอีเมลสรุปประจำสัปดาห์ ส่วนนี้กำหนดเพียงว่าสัปดาห์ใดจะส่ง วันที่อ้างอิงเขตเวลาของเว็บไซต์"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "You do not have permission to do this."
+msgstr "คุณไม่มีสิทธิ์ทำรายการนี้"
+
+msgid "Autopilot Pro settings saved."
+msgstr "บันทึกการตั้งค่าระบบอัตโนมัติ Pro แล้ว"
+
+msgid "Smart Placement Pro saved."
+msgstr "บันทึกจัดวางอัจฉริยะ Pro แล้ว"
+
+msgid "Smart Placement Pro"
+msgstr "จัดวางอัจฉริยะ Pro"
+
+msgid "Automatic"
+msgstr "อัตโนมัติ"
+
+msgid "Manual"
+msgstr "ด้วยตนเอง"
+
+msgid "You can run as many tests as you like at the same time, each on its own slot."
+msgstr "รันการทดสอบพร้อมกันได้ไม่จำกัด โดยแต่ละรายการใช้ช่องของตนเอง"
+
+msgid "Use a clear winner by itself"
+msgstr "ใช้ผู้ชนะที่ชัดเจนโดยอัตโนมัติ"
+
+msgid "Once a day, a test with a clear winner moves its slot to the winning position and ends. Needs the same 200 views per position and clear difference as pressing Use the winner. Off until you switch it on."
+msgstr "วันละครั้ง การทดสอบที่มีผู้ชนะชัดเจนจะย้ายช่องโฆษณาไปยังตำแหน่งที่ชนะแล้วจบการทดสอบ ต้องมียอดดู 200 ครั้งต่อตำแหน่งและผลต่างชัดเจนเช่นเดียวกับการกดใช้ผู้ชนะ ปิดไว้จนกว่าคุณจะเปิด"
+
+msgid "Winning positions"
+msgstr "ตำแหน่งที่ชนะ"
+
+msgid "Nothing yet. Each time a winner is used it is listed here."
+msgstr "ยังไม่มีข้อมูล ทุกครั้งที่ใช้ผู้ชนะจะแสดงรายการที่นี่"
+
+msgid "Date"
+msgstr "วันที่"
+
+msgid "Slot"
+msgstr "ช่องโฆษณา"
+
+msgid "Tested"
+msgstr "ที่ทดสอบ"
+
+msgid "Winner"
+msgstr "ผู้ชนะ"
+
+msgid "Clicks / views"
+msgstr "คลิก / ยอดดู"
+
+msgid "paragraph %1$d or %2$d"
+msgstr "ย่อหน้าที่ %1$d หรือ %2$d"
+
+msgid "paragraph %d"
+msgstr "ย่อหน้าที่ %d"
+
+msgid "What the tests have learned"
+msgstr "สิ่งที่ได้จากการทดสอบ"
+
+msgid "Position"
+msgstr "ตำแหน่ง"
+
+msgid "Won"
+msgstr "ชนะ"
+
+msgid "After paragraph %d"
+msgstr "หลังย่อหน้าที่ %d"
+
+msgid "Advert Rotation Pro"
+msgstr "หมุนเวียนโฆษณา Pro"
+
+msgid "No rules"
+msgstr "ไม่มีกฎ"
+
+msgid "Leave a field empty for no rule. Rules apply on top of the weights you set in Groups. They depend on the post and the date, so cached pages stay correct."
+msgstr "เว้นว่างหากไม่ต้องการใช้กฎ กฎใช้เพิ่มจากค่าน้ำหนักที่ตั้งในกลุ่ม โดยขึ้นกับบทความและวันที่ หน้าที่แคชไว้จึงยังถูกต้อง"
+
+msgid "The daily view cap needs counting. Switch on \"Count views and clicks on adverts\" in Revenue Settings."
+msgstr "การจำกัดยอดดูรายวันต้องมีการนับยอด เปิด “Count views and clicks on adverts” ในการตั้งค่ารายได้"
+
+msgid "Do not repeat an advert on the same page"
+msgstr "ไม่แสดงโฆษณาซ้ำในหน้าเดียวกัน"
+
+msgid "When a page has several slots, each shows a different advert while others are available."
+msgstr "เมื่อหน้าหนึ่งมีหลายช่อง แต่ละช่องจะแสดงโฆษณาต่างกันตราบที่ยังมีโฆษณาอื่น"
+
+msgid "Add an offer first in Revenue Manager, Offers."
+msgstr "เพิ่มข้อเสนอก่อนที่จัดการรายได้ > ข้อเสนอ"
+
+msgid "Advert"
+msgstr "โฆษณา"
+
+msgid "Until"
+msgstr "ถึง"
+
+msgid "Views per day"
+msgstr "ยอดดูต่อวัน"
+
+msgid "Search intent"
+msgstr "เจตนาการค้นหา"
+
+msgid "Any"
+msgstr "ทั้งหมด"
+
+msgid "Search intent: the advert shows only on posts written for that intent. Posts with no known intent still show it."
+msgstr "เจตนาการค้นหา: โฆษณาจะแสดงเฉพาะบทความที่เขียนเพื่อเจตนานั้น บทความที่ไม่ทราบเจตนายังแสดงโฆษณา"
+
+msgid "Save rules"
+msgstr "บันทึกกฎ"
+
+msgid "Rotation rules saved."
+msgstr "บันทึกกฎการหมุนเวียนแล้ว"
+
+msgid "A lead is added"
+msgstr "มีการเพิ่มลูกค้าเป้าหมาย"
+
+msgid "A placement winner is used"
+msgstr "มีการใช้ตำแหน่งที่ชนะ"
+
+msgid "Address removed."
+msgstr "ลบที่อยู่แล้ว"
+
+msgid "Test delivered."
+msgstr "ส่งการทดสอบสำเร็จ"
+
+msgid "The test did not arrive; it will be tried again. See the delivery log."
+msgstr "การทดสอบส่งไม่ถึง ระบบจะลองใหม่ ดูบันทึกการส่ง"
+
+msgid "Use a full https:// address that points to a public website."
+msgstr "ใช้ที่อยู่แบบ https:// เต็มรูปแบบที่ชี้ไปยังเว็บไซต์สาธารณะ"
+
+msgid "You can add up to 10 addresses."
+msgstr "เพิ่มได้สูงสุด 10 ที่อยู่"
+
+msgid "The secret could not be kept because this site cannot encrypt it. Check the Status screen."
+msgstr "เก็บรหัสลับไม่ได้ เพราะเว็บไซต์นี้เข้ารหัสไม่ได้ ตรวจสอบหน้าสถานะ"
+
+msgid "Address added. Copy its secret now: it is shown only once."
+msgstr "เพิ่มที่อยู่แล้ว คัดลอกรหัสลับตอนนี้ ระบบแสดงเพียงครั้งเดียว"
+
+msgid "Secret for the new address"
+msgstr "รหัสลับสำหรับที่อยู่ใหม่"
+
+msgid "Shown once"
+msgstr "แสดงครั้งเดียว"
+
+msgid "Your receiver uses it to check the signature. It cannot be shown again."
+msgstr "ปลายทางใช้รหัสนี้ตรวจลายเซ็น และจะแสดงอีกไม่ได้"
+
+msgid "Outgoing webhooks"
+msgstr "Webhook ขาออก"
+
+msgid "Data leaves this site only to the addresses listed here. Each request is signed: header X-Autopotamus-Signature is v1= plus the HMAC-SHA256 of \"timestamp.body\" with the secret, and the timestamp is in X-Autopotamus-Timestamp. A failed delivery is tried again after 1, 5 and 30 minutes. Email and name of a lead are sent only when the person gave consent."
+msgstr "ข้อมูลจะออกจากเว็บไซต์ไปยังที่อยู่ในรายการนี้เท่านั้น ทุกคำขอมีลายเซ็น: ส่วนหัว X-Autopotamus-Signature คือ v1= ตามด้วย HMAC-SHA256 ของ \"timestamp.body\" ด้วยรหัสลับ และเวลาอยู่ใน X-Autopotamus-Timestamp หากส่งไม่สำเร็จจะลองใหม่หลัง 1, 5 และ 30 นาที อีเมลและชื่อของลูกค้าเป้าหมายจะส่งเมื่อบุคคลนั้นยินยอมแล้วเท่านั้น"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "Address"
+msgstr "ที่อยู่"
+
+msgid "Events"
+msgstr "เหตุการณ์"
+
+msgid "Send a test"
+msgstr "ส่งทดสอบ"
+
+msgid "Remove"
+msgstr "ลบ"
+
+msgid "Add an address"
+msgstr "เพิ่มที่อยู่ปลายทาง"
+
+msgid "Name (for you)"
+msgstr "ชื่อ (สำหรับคุณ)"
+
+msgid "Address (https only)"
+msgstr "ที่อยู่ (https เท่านั้น)"
+
+msgid "Add address"
+msgstr "เพิ่มที่อยู่"
+
+msgid "Delivery log"
+msgstr "บันทึกการส่ง"
+
+msgid "Nothing sent yet."
+msgstr "ยังไม่มีการส่ง"
+
+msgid "Time (UTC)"
+msgstr "เวลา (UTC)"
+
+msgid "Event"
+msgstr "เหตุการณ์"
+
+msgid "Result"
+msgstr "ผลลัพธ์"
+
+msgid "Tries"
+msgstr "จำนวนครั้งที่ลอง"
+
+msgid "Delivered"
+msgstr "ส่งสำเร็จ"
+
+msgid "Waiting to try again"
+msgstr "รอลองใหม่"
+
+msgid "Failed"
+msgstr "ล้มเหลว"
+
+msgid "Batch images"
+msgstr "เพิ่มรูปหลายบทความ"
+
+msgid "Adds an image to AI drafts that have none, up to %d per press, one after another, with the image source chosen in AI Settings. It uses the same steps as the single \"Add image\" button: every image is logged and can be undone, and the budget and \"Pause all AI\" apply. Drafts only; nothing is approved or published."
+msgstr "เพิ่มรูปให้ฉบับร่างจาก AI ที่ยังไม่มีรูป สูงสุด %d รายการต่อการกดหนึ่งครั้ง ทีละรายการ ด้วยแหล่งรูปที่เลือกในตั้งค่า AI ใช้ขั้นตอนเดียวกับปุ่ม “เพิ่มรูปภาพ”: ทุกภาพถูกบันทึกและยกเลิกได้ โดยอยู่ภายใต้งบประมาณและ “หยุด AI ทั้งหมด” เฉพาะฉบับร่าง ไม่มีการอนุมัติหรือเผยแพร่"
+
+msgid "Choose an image source and save its key in AI Settings first."
+msgstr "เลือกแหล่งรูปภาพและบันทึกคีย์ในตั้งค่า AI ก่อน"
+
+msgid "Add images"
+msgstr "เพิ่มรูปภาพ"
+
+msgid "This needs an active Pro license."
+msgstr "ต้องมีสิทธิ์ Pro ที่ใช้งานอยู่"
+
+msgid "Added an image to %d draft."
+msgid_plural "Added images to %d drafts."
+msgstr[0] "เพิ่มรูปให้ฉบับร่างแล้ว %d รายการ"
+
+msgid "%1$s Stopped: %2$s"
+msgstr "%1$s หยุดเพราะ: %2$s"
+
+msgid "No draft needed an image."
+msgstr "ไม่มีฉบับร่างที่ต้องการรูป"
+
+msgid "The license server sent an answer that could not be verified (HTTP %d)."
+msgstr "เซิร์ฟเวอร์สิทธิ์ส่งคำตอบที่ตรวจสอบไม่ได้ (HTTP %d)"
+
+msgid "The store site was in maintenance mode or unavailable. Try the update again in a minute."
+msgstr "ร้านค้าอยู่ในโหมดบำรุงรักษาหรือไม่พร้อมใช้งาน ลองอัปเดตใหม่ในอีกสักครู่"
+
+msgid "The license server answer failed its signature check."
+msgstr "คำตอบจากเซิร์ฟเวอร์สิทธิ์ไม่ผ่านการตรวจลายเซ็น"
+
+msgid "The license server answer did not match this request."
+msgstr "คำตอบจากเซิร์ฟเวอร์สิทธิ์ไม่ตรงกับคำขอนี้"
+
+msgid "The license server answer is out of date. Check this site's clock."
+msgstr "คำตอบจากเซิร์ฟเวอร์สิทธิ์ล้าสมัย ตรวจสอบนาฬิกาของเว็บไซต์"
+
+msgid "License"
+msgstr "สิทธิ์การใช้งาน"
+
+msgid "Status"
+msgstr "สถานะ"
+
+msgid "Expires"
+msgstr "หมดอายุ"
+
+msgid "Lifetime"
+msgstr "ตลอดชีพ"
+
+msgid "Expires %s"
+msgstr "หมดอายุ %s"
+
+msgid "Activation failed."
+msgstr "เปิดใช้งานไม่สำเร็จ"
+
+msgid "License activated."
+msgstr "เปิดใช้สิทธิ์แล้ว"
+
+msgid "License deactivated on this site."
+msgstr "ปิดใช้สิทธิ์บนเว็บไซต์นี้แล้ว"
+
+msgid "No license key is saved on this site."
+msgstr "ไม่มีคีย์สิทธิ์ที่บันทึกไว้บนเว็บไซต์นี้"
+
+msgid "The license on this site is not active (status: %s)."
+msgstr "สิทธิ์บนเว็บไซต์นี้ไม่ได้ใช้งานอยู่ (สถานะ: %s)"
+
+msgid "The license server refused the request."
+msgstr "เซิร์ฟเวอร์สิทธิ์ปฏิเสธคำขอ"
+
+msgid "The store has no checksum saved for this release."
+msgstr "ร้านค้าไม่มีค่าตรวจสอบ (checksum) ของรุ่นนี้"
+
+msgid "Your license does not include this update."
+msgstr "สิทธิ์ของคุณไม่รวมอัปเดตนี้"
+
+msgid "Could not get the update: %s"
+msgstr "ดาวน์โหลดอัปเดตไม่ได้: %s"
+
+msgid "The downloaded update did not match its checksum and was discarded."
+msgstr "ไฟล์อัปเดตที่ดาวน์โหลดไม่ตรงกับค่าตรวจสอบ จึงถูกทิ้ง"
+
+msgid "Holiday mode (hold Autopilot and the weekly email between two dates) and a review schedule (every week, every second week, or the first week of the month)."
+msgstr "โหมดวันหยุด (พักระบบอัตโนมัติและอีเมลสรุปประจำสัปดาห์ระหว่างสองวันที่กำหนด) และกำหนดการสรุป (ทุกสัปดาห์ สัปดาห์เว้นสัปดาห์ หรือสัปดาห์แรกของเดือน)"
+
+msgid "Unlimited placement tests at once, optional automatic use of a clear winner, and a history of winning positions."
+msgstr "ทดสอบตำแหน่งพร้อมกันได้ไม่จำกัด เลือกให้ใช้ผู้ชนะที่ชัดเจนโดยอัตโนมัติได้ และมีประวัติตำแหน่งที่ชนะ"
+
+msgid "Rules per advert: dates, a daily view cap and search intent. Optional: never repeat an advert on one page."
+msgstr "กฎรายโฆษณา: วันที่ ยอดดูสูงสุดต่อวัน และเจตนาการค้นหา เลือกไม่ให้โฆษณาซ้ำในหน้าเดียวกันได้"
+
+msgid "Webhooks Pro"
+msgstr "Webhooks Pro"
+
+msgid "Send signed webhooks to addresses you add when a lead is added or a placement winner is used."
+msgstr "ส่ง Webhook พร้อมลายเซ็นไปยังที่อยู่ที่คุณเพิ่ม เมื่อมีลูกค้าเป้าหมายใหม่หรือมีการใช้ตำแหน่งที่ชนะ"
+
+msgid "AI Writer Pro"
+msgstr "นักเขียน AI Pro"
+
+msgid "A bulk queue of up to 500 keywords (50 a day) and one button that adds images to AI drafts that have none."
+msgstr "คิวเขียนจำนวนมากได้สูงสุด 500 คีย์เวิร์ด (วันละ 50) และปุ่มเดียวสำหรับเพิ่มรูปให้ฉบับร่างจาก AI ที่ยังไม่มีรูป"

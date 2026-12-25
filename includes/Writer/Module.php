@@ -28,6 +28,10 @@ final class Module {
 				'id'   => self::ID,
 				'name' => 'AI Writer Pro',
 				'desc' => 'A bulk queue of up to 500 keywords (50 a day) and one button that adds images to AI drafts that have none.',
+				'i18n' => static fn(): array => array(
+					'name' => __( 'AI Writer Pro', 'autopotamus-pro' ),
+					'desc' => __( 'A bulk queue of up to 500 keywords (50 a day) and one button that adds images to AI drafts that have none.', 'autopotamus-pro' ),
+				),
 				'init' => array( self::class, 'init' ),
 			)
 		);

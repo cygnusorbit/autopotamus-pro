@@ -32,6 +32,10 @@ final class Module {
 				'id'   => self::ID,
 				'name' => 'Smart Placement Pro',
 				'desc' => 'Unlimited placement tests at once, optional automatic use of a clear winner, and a history of winning positions.',
+				'i18n' => static fn(): array => array(
+					'name' => __( 'Smart Placement Pro', 'autopotamus-pro' ),
+					'desc' => __( 'Unlimited placement tests at once, optional automatic use of a clear winner, and a history of winning positions.', 'autopotamus-pro' ),
+				),
 				'init' => array( self::class, 'init' ),
 			)
 		);

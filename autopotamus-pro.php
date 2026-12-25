@@ -2,20 +2,21 @@
 /**
  * Plugin Name:       Autopotamus Pro
  * Description:       Pro add-on for Autopotamus.
- * Version:           0.0.4
+ * Version:           0.0.5
  * Requires at least: 6.4
  * Requires PHP:      8.1
  * Author:            1Hotdesigns
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       autopotamus-pro
+ * Domain Path:       /languages
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AUTOPOTAMUS_PRO_VERSION', '0.0.4' );
+define( 'AUTOPOTAMUS_PRO_VERSION', '0.0.5' );
 define( 'AUTOPOTAMUS_PRO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AUTOPOTAMUS_PRO_MIN_CORE', '0.0.5' );
 
@@ -31,6 +32,15 @@ spl_autoload_register(
 			require_once $file;
 		}
 	}
+);
+
+// Bundled translations (languages/). Priority 0: modules register at init 5.
+add_action(
+	'init',
+	static function (): void {
+		load_plugin_textdomain( 'autopotamus-pro', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+	},
+	0
 );
 
 add_action( 'plugins_loaded', array( '\\AutopotamusPro\\Bootstrap', 'init' ), 20 );

@@ -24,6 +24,10 @@ final class Module {
 				'id'   => self::ID,
 				'name' => 'Autopilot Pro',
 				'desc' => 'Holiday mode (hold Autopilot and the weekly email between two dates) and a review schedule (every week, every second week, or the first week of the month).',
+				'i18n' => static fn(): array => array(
+					'name' => __( 'Autopilot Pro', 'autopotamus-pro' ),
+					'desc' => __( 'Holiday mode (hold Autopilot and the weekly email between two dates) and a review schedule (every week, every second week, or the first week of the month).', 'autopotamus-pro' ),
+				),
 				'init' => array( self::class, 'init' ),
 			)
 		);
@@ -205,7 +209,7 @@ final class Module {
 		echo '<label for="ap-hol-to">' . esc_html__( 'Until (included)', 'autopotamus-pro' ) . '</label> <input type="date" id="ap-hol-to" name="to" value="' . esc_attr( $cfg['to'] ) . '" /></p>';
 		$ui::toggle( 'pause_autopilot', $cfg['pause_autopilot'], __( 'Hold Autopilot', 'autopotamus-pro' ), __( 'The daily run is skipped while holiday mode is on. "Run once now" still works.', 'autopotamus-pro' ) );
 		$ui::toggle( 'hold_email', $cfg['hold_email'], __( 'Hold the Weekly Review email', 'autopotamus-pro' ), __( 'No email is sent while holiday mode is on.', 'autopotamus-pro' ) );
-		$ui::toggle( 'hands_off', $cfg['hands_off'], __( 'Hands-off: approve good drafts', 'autopotamus-pro' ), __( 'Off by default. Needs "Balanced" on. A draft that Autopilot just wrote is marked approved when its Content Score reaches the minimum below. It stays a draft: you still publish it. Review drafts anyway; unattended AI content can fall under Google\'s spam policy on scaled content.', 'autopotamus-pro' ) );
+		$ui::toggle( 'hands_off', $cfg['hands_off'], __( 'Hands-off: approve good drafts', 'autopotamus-pro' ), __( 'Off by default. Needs "Balanced" on. A draft that Autopilot just wrote is marked approved when its Content Score reaches the minimum below. Approving does not publish. A draft is published only by you, or by Autopilot if you switched on publishing there. Review drafts anyway; unattended AI content can fall under Google\'s spam policy on scaled content.', 'autopotamus-pro' ) );
 		echo '<p><label for="ap-min">' . esc_html__( 'Minimum Content Score to approve', 'autopotamus-pro' ) . '</label><br /><input type="number" min="50" max="100" class="small-text" id="ap-min" name="min_score" value="' . esc_attr( (string) $cfg['min_score'] ) . '" /></p>';
 		echo '<p><label for="ap-every">' . esc_html__( 'Weekly Review email schedule', 'autopotamus-pro' ) . '</label><br /><select id="ap-every" name="every">';
 		foreach ( array( 1 => __( 'Every week', 'autopotamus-pro' ), 2 => __( 'Every second week', 'autopotamus-pro' ), 4 => __( 'First week of the month', 'autopotamus-pro' ) ) as $v => $label ) {
